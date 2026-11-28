@@ -19,8 +19,8 @@ const TINTA_PADRAO = "bg-zinc-800/40 hover:bg-zinc-700/40 hover:ring-zinc-600/60
 
 function contarEleitores(eleitores: Eleitor[], estado: EstadoAltavia): number {
   const alvos = new Set([estado.nome.toLowerCase(), estado.sigla.toLowerCase()]);
-  return eleitores.filter((e) => alvos.has((e.state ?? "").trim().toLowerCase())
-    ).length;
+  return eleitores.filter((e) => alvos.has((e.state ?? "").trim().toLowerCase()))
+    .length;
 }
 
 interface MapaAltaviaProps {
@@ -89,7 +89,7 @@ export function MapaAltavia({ eleitores }: MapaAltaviaProps) {
         </div>
 
         <p className="mt-3 text-[11px] leading-relaxed text-zinc-600">
-          República de Altávia — {ESTADOS_ALTAVIA.length} estados. {" "}
+          República de Altávia — {ESTADOS_ALTAVIA.length} estados.{" "}
           {formatarNumero(total)}{" "}
           {total === 1 ? "eleitor registrado" : "eleitores registrados"} no
           cadastro nacional do TEA.
